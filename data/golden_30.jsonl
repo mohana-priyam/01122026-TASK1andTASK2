@@ -1,0 +1,30 @@
+{"question_id": "Q01", "question": "What time should employees arrive at work?", "ground_truth": "Employees must arrive by 9:00 AM.", "expected_source": "attendance_policy.txt"}
+{"question_id": "Q02", "question": "What are the standard working hours?", "ground_truth": "Standard working hours are 9:00 AM to 6:00 PM.", "expected_source": "attendance_policy.txt"}
+{"question_id": "Q03", "question": "Which days are normal working days?", "ground_truth": "Monday to Friday.", "expected_source": "attendance_policy.txt"}
+{"question_id": "Q04", "question": "How should employees record attendance?", "ground_truth": "Using the company attendance system.", "expected_source": "attendance_policy.txt"}
+{"question_id": "Q05", "question": "Who should be informed about late arrival?", "ground_truth": "The employee's manager.", "expected_source": "attendance_policy.txt"}
+{"question_id": "Q06", "question": "How many casual leaves are provided annually?", "ground_truth": "12 casual leaves.", "expected_source": "leave_policy.txt"}
+{"question_id": "Q07", "question": "How many sick leaves are provided annually?", "ground_truth": "12 sick leaves.", "expected_source": "leave_policy.txt"}
+{"question_id": "Q08", "question": "How early should normal leave requests be submitted?", "ground_truth": "At least two days in advance.", "expected_source": "leave_policy.txt"}
+{"question_id": "Q09", "question": "Can unused casual leave be carried forward?", "ground_truth": "No, unused casual leave cannot be carried forward.", "expected_source": "leave_policy.txt"}
+{"question_id": "Q10", "question": "How should emergency sick leave be reported?", "ground_truth": "As soon as possible.", "expected_source": "leave_policy.txt"}
+{"question_id": "Q11", "question": "When are monthly salaries paid?", "ground_truth": "On the last working day of every month.", "expected_source": "salary_policy.txt"}
+{"question_id": "Q12", "question": "Where can employees access their payslips?", "ground_truth": "Through the employee portal.", "expected_source": "salary_policy.txt"}
+{"question_id": "Q13", "question": "What are possible salary deductions?", "ground_truth": "Provident fund and applicable tax.", "expected_source": "salary_policy.txt"}
+{"question_id": "Q14", "question": "Who approves work from home requests?", "ground_truth": "The employee's manager.", "expected_source": "work_from_home_policy.txt"}
+{"question_id": "Q15", "question": "What are remote working hours?", "ground_truth": "9:00 AM to 6:00 PM.", "expected_source": "work_from_home_policy.txt"}
+{"question_id": "Q16", "question": "Must remote employees attend online meetings?", "ground_truth": "Yes, they must attend scheduled online meetings.", "expected_source": "work_from_home_policy.txt"}
+{"question_id": "Q17", "question": "How often is employee performance reviewed?", "ground_truth": "Annually.", "expected_source": "performance_policy.txt"}
+{"question_id": "Q18", "question": "Name two performance evaluation factors.", "ground_truth": "Productivity and quality of work.", "expected_source": "performance_policy.txt"}
+{"question_id": "Q19", "question": "Who evaluates employee performance?", "ground_truth": "Managers.", "expected_source": "performance_policy.txt"}
+{"question_id": "Q20", "question": "When does new employee onboarding take place?", "ground_truth": "During the first week.", "expected_source": "training_policy.txt"}
+{"question_id": "Q21", "question": "How can employees request additional training?", "ground_truth": "Through their reporting manager.", "expected_source": "training_policy.txt"}
+{"question_id": "Q22", "question": "What is Arun's employee ID?", "ground_truth": "101.", "expected_source": "employee_directory.txt"}
+{"question_id": "Q23", "question": "Which department does Priya work in?", "ground_truth": "HR.", "expected_source": "employee_directory.txt"}
+{"question_id": "Q24", "question": "What is Divya's designation?", "ground_truth": "Tester.", "expected_source": "employee_directory.txt"}
+{"question_id": "Q25", "question": "What is Meena's monthly salary?", "ground_truth": "60000.", "expected_source": "employee_directory.txt"}
+{"question_id": "Q26", "question": "Who works as a Data Engineer?", "ground_truth": "Kavya.", "expected_source": "employee_directory.txt"}
+{"question_id": "Q27", "question": "What benefit can eligible full-time employees enroll in?", "ground_truth": "The company health insurance plan.", "expected_source": "benefits_policy.txt"}
+{"question_id": "Q28", "question": "Who should employees contact for insurance claim assistance?", "ground_truth": "HR.", "expected_source": "benefits_policy.txt"}
+{"question_id": "Q29", "question": "What is the standard resignation notice period?", "ground_truth": "30 days unless the employment agreement specifies otherwise.", "expected_source": "resignation_policy.txt"}
+{"question_id": "Q30", "question": "Who coordinates the employee exit interview?", "ground_truth": "HR.", "expected_source": "resignation_policy.txt"}

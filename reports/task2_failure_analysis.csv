@@ -1,0 +1,9 @@
+question_id,question,failure_type,fix_applied,before_average,after_average,improvement,before_source_found,after_source_found,before_faithfulness,after_faithfulness,before_answer_relevancy,after_answer_relevancy,before_context_precision,after_context_precision,before_context_recall,after_context_recall
+Q18,Name two performance evaluation factors.,Generation Failure,Improved answer selection logic,0.55,0.55,0.0,True,True,1.0,1.0,0.0,0.0,0.2,0.2,1.0,1.0
+Q19,Who evaluates employee performance?,Generation Failure,Improved answer selection logic,0.55,0.55,0.0,True,True,1.0,1.0,0.0,0.0,0.2,0.2,1.0,1.0
+Q12,Where can employees access their payslips?,Generation Failure,Improved answer selection logic,0.6125,0.8,0.1875,True,True,1.0,1.0,0.25,1.0,0.2,0.2,1.0,1.0
+Q14,Who approves work from home requests?,Generation Failure,Improved answer selection logic,0.6125,0.6125,0.0,True,True,1.0,1.0,0.25,0.25,0.2,0.2,1.0,1.0
+Q20,When does new employee onboarding take place?,Generation Failure,Improved answer selection logic,0.6125,0.7375,0.125,True,True,1.0,1.0,0.25,0.75,0.2,0.2,1.0,1.0
+Q03,Which days are normal working days?,Generation Failure,Improved answer selection logic,0.6333,0.6333,0.0,True,True,1.0,1.0,0.3333,0.3333,0.2,0.2,1.0,1.0
+Q16,Must remote employees attend online meetings?,Generation Failure,Improved answer selection logic,0.6572,0.6572,0.0,True,True,1.0,1.0,0.7143,0.7143,0.2,0.2,0.7143,0.7143
+Q05,Who should be informed about late arrival?,Generation Failure,Improved answer selection logic,0.675,0.675,0.0,True,True,1.0,1.0,0.5,0.5,0.2,0.2,1.0,1.0

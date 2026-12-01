@@ -1,0 +1,4 @@
+variant,faithfulness,answer_relevancy,context_precision,context_recall,average_time_seconds,total_time_seconds,estimated_api_cost_inr
+A,1.0,0.8058,0.22,0.9863,0.0068,0.2031,0.0
+B,1.0,0.8058,0.2267,0.978,0.0053,0.1593,0.0
+C,1.0,0.8058,0.2267,0.978,0.0061,0.1833,0.0

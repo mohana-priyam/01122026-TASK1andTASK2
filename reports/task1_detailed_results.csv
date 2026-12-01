@@ -1,0 +1,91 @@
+variant,question_id,question,expected_source,retrieved_source,answer,faithfulness,answer_relevancy,context_precision,context_recall,time_seconds
+A,Q01,What time should employees arrive at work?,attendance_policy.txt,attendance_policy.txt,Employees must arrive at work by 9:00 AM.,1.0,1.0,0.2,1.0,0.059395
+A,Q02,What are the standard working hours?,attendance_policy.txt,attendance_policy.txt,"Standard working hours are 9:00 AM to 6:00 PM, Monday to Friday.",1.0,1.0,0.2,1.0,0.006982
+A,Q03,Which days are normal working days?,attendance_policy.txt,work_from_home_policy.txt,Remote employees must remain available during normal working hours from 9:00 AM to 6:00 PM.,1.0,0.3333,0.2,1.0,0.005576
+A,Q04,How should employees record attendance?,attendance_policy.txt,attendance_policy.txt,Employees must record attendance using the company attendance system.,1.0,1.0,0.2,1.0,0.004877
+A,Q05,Who should be informed about late arrival?,attendance_policy.txt,attendance_policy.txt,Late arrivals must be reported to the manager.,1.0,0.5,0.2,1.0,0.005152
+A,Q06,How many casual leaves are provided annually?,leave_policy.txt,leave_policy.txt,Full-time employees receive 12 casual leaves and 12 sick leaves per calendar year.,1.0,1.0,0.2,1.0,0.005028
+A,Q07,How many sick leaves are provided annually?,leave_policy.txt,leave_policy.txt,Full-time employees receive 12 casual leaves and 12 sick leaves per calendar year.,1.0,1.0,0.2,1.0,0.004799
+A,Q08,How early should normal leave requests be submitted?,leave_policy.txt,leave_policy.txt,Leave requests must be submitted to the manager at least two days in advance.,1.0,1.0,0.2,1.0,0.004796
+A,Q09,Can unused casual leave be carried forward?,leave_policy.txt,leave_policy.txt,Unused casual leave cannot be carried forward.,1.0,0.875,0.2,0.875,0.004877
+A,Q10,How should emergency sick leave be reported?,leave_policy.txt,leave_policy.txt,Emergency sick leave must be reported as soon as possible.,1.0,1.0,0.2,1.0,0.004608
+A,Q11,When are monthly salaries paid?,salary_policy.txt,salary_policy.txt,Employee salaries are paid on the last working day of every month.,1.0,1.0,0.2,1.0,0.004578
+A,Q12,Where can employees access their payslips?,salary_policy.txt,salary_policy.txt,Employees can request additional training through their reporting manager.,1.0,0.25,0.2,1.0,0.004869
+A,Q13,What are possible salary deductions?,salary_policy.txt,salary_policy.txt,Salary deductions may include provident fund and applicable tax.,1.0,1.0,0.2,1.0,0.004675
+A,Q14,Who approves work from home requests?,work_from_home_policy.txt,work_from_home_policy.txt,Employees may request work from home with prior manager approval.,1.0,0.25,0.2,1.0,0.004559
+A,Q15,What are remote working hours?,work_from_home_policy.txt,work_from_home_policy.txt,Remote employees must remain available during normal working hours from 9:00 AM to 6:00 PM.,1.0,1.0,0.2,1.0,0.004544
+A,Q16,Must remote employees attend online meetings?,work_from_home_policy.txt,work_from_home_policy.txt,Employees must attend scheduled online meetings and protect confidential company information.,1.0,0.7143,0.2,0.7143,0.0055
+A,Q17,How often is employee performance reviewed?,performance_policy.txt,performance_policy.txt,Employee performance is reviewed annually.,1.0,1.0,0.2,1.0,0.005182
+A,Q18,Name two performance evaluation factors.,performance_policy.txt,performance_policy.txt,Employee performance is reviewed annually.,1.0,0.0,0.2,1.0,0.005105
+A,Q19,Who evaluates employee performance?,performance_policy.txt,performance_policy.txt,Employee performance is reviewed annually.,1.0,0.0,0.2,1.0,0.004898
+A,Q20,When does new employee onboarding take place?,training_policy.txt,benefits_policy.txt,Benefit details are provided during employee onboarding.,1.0,0.25,0.2,1.0,0.004611
+A,Q21,How can employees request additional training?,training_policy.txt,training_policy.txt,Employees can request additional training through their reporting manager.,1.0,1.0,0.2,1.0,0.004518
+A,Q22,What is Arun's employee ID?,employee_directory.txt,employee_directory.txt,"Employee 101 is Arun, Developer, IT department, monthly salary 45000.",1.0,1.0,0.4,1.0,0.004995
+A,Q23,Which department does Priya work in?,employee_directory.txt,employee_directory.txt,"Employee 102 is Priya, HR Executive, HR department, monthly salary 40000.",1.0,1.0,0.4,1.0,0.005297
+A,Q24,What is Divya's designation?,employee_directory.txt,employee_directory.txt,"Employee 104 is Divya, Tester, IT department, monthly salary 42000.",1.0,1.0,0.2,1.0,0.005159
+A,Q25,What is Meena's monthly salary?,employee_directory.txt,employee_directory.txt,"Employee 106 is Meena, HR Manager, HR department, monthly salary 60000.",1.0,1.0,0.4,1.0,0.004994
+A,Q26,Who works as a Data Engineer?,employee_directory.txt,employee_directory.txt,"Employee 110 is Kavya, Data Engineer, IT department, monthly salary 58000.",1.0,1.0,0.2,1.0,0.004768
+A,Q27,What benefit can eligible full-time employees enroll in?,benefits_policy.txt,benefits_policy.txt,Eligible full-time employees can enroll in the company health insurance plan.,1.0,1.0,0.2,1.0,0.00458
+A,Q28,Who should employees contact for insurance claim assistance?,benefits_policy.txt,benefits_policy.txt,"Employees should contact HR for policy coverage, dependent enrollment and claim assistance.",1.0,1.0,0.2,1.0,0.004629
+A,Q29,What is the standard resignation notice period?,resignation_policy.txt,resignation_policy.txt,The standard notice period is 30 days unless the employment agreement specifies otherwise.,1.0,1.0,0.2,1.0,0.004603
+A,Q30,Who coordinates the employee exit interview?,resignation_policy.txt,resignation_policy.txt,HR coordinates the exit interview and final settlement process.,1.0,1.0,0.2,1.0,0.00493
+B,Q01,What time should employees arrive at work?,attendance_policy.txt,attendance_policy.txt,Employees must arrive at work by 9:00 AM.,1.0,1.0,0.2,1.0,0.00649
+B,Q02,What are the standard working hours?,attendance_policy.txt,attendance_policy.txt,"Standard working hours are 9:00 AM to 6:00 PM, Monday to Friday.",1.0,1.0,0.2,1.0,0.006962
+B,Q03,Which days are normal working days?,attendance_policy.txt,work_from_home_policy.txt,Remote employees must remain available during normal working hours from 9:00 AM to 6:00 PM.,1.0,0.3333,0.2,1.0,0.006535
+B,Q04,How should employees record attendance?,attendance_policy.txt,attendance_policy.txt,Employees must record attendance using the company attendance system.,1.0,1.0,0.2,1.0,0.004579
+B,Q05,Who should be informed about late arrival?,attendance_policy.txt,attendance_policy.txt,Late arrivals must be reported to the manager.,1.0,0.5,0.2,1.0,0.007197
+B,Q06,How many casual leaves are provided annually?,leave_policy.txt,leave_policy.txt,Full-time employees receive 12 casual leaves and 12 sick leaves per calendar year.,1.0,1.0,0.2,1.0,0.004802
+B,Q07,How many sick leaves are provided annually?,leave_policy.txt,leave_policy.txt,Full-time employees receive 12 casual leaves and 12 sick leaves per calendar year.,1.0,1.0,0.2,1.0,0.004575
+B,Q08,How early should normal leave requests be submitted?,leave_policy.txt,leave_policy.txt,Leave requests must be submitted to the manager at least two days in advance.,1.0,1.0,0.2,1.0,0.005647
+B,Q09,Can unused casual leave be carried forward?,leave_policy.txt,leave_policy.txt,Unused casual leave cannot be carried forward.,1.0,0.875,0.2,0.875,0.004937
+B,Q10,How should emergency sick leave be reported?,leave_policy.txt,leave_policy.txt,Emergency sick leave must be reported as soon as possible.,1.0,1.0,0.2,1.0,0.004887
+B,Q11,When are monthly salaries paid?,salary_policy.txt,salary_policy.txt,Employee salaries are paid on the last working day of every month.,1.0,1.0,0.2,1.0,0.005567
+B,Q12,Where can employees access their payslips?,salary_policy.txt,training_policy.txt,Employees can request additional training through their reporting manager.,1.0,0.25,0.2,1.0,0.004776
+B,Q13,What are possible salary deductions?,salary_policy.txt,salary_policy.txt,Salary deductions may include provident fund and applicable tax.,1.0,1.0,0.2,1.0,0.004764
+B,Q14,Who approves work from home requests?,work_from_home_policy.txt,work_from_home_policy.txt,Employees may request work from home with prior manager approval.,1.0,0.25,0.2,0.75,0.004922
+B,Q15,What are remote working hours?,work_from_home_policy.txt,work_from_home_policy.txt,Remote employees must remain available during normal working hours from 9:00 AM to 6:00 PM.,1.0,1.0,0.2,1.0,0.005557
+B,Q16,Must remote employees attend online meetings?,work_from_home_policy.txt,work_from_home_policy.txt,Employees must attend scheduled online meetings and protect confidential company information.,1.0,0.7143,0.2,0.7143,0.00514
+B,Q17,How often is employee performance reviewed?,performance_policy.txt,performance_policy.txt,Employee performance is reviewed annually.,1.0,1.0,0.2,1.0,0.005184
+B,Q18,Name two performance evaluation factors.,performance_policy.txt,performance_policy.txt,Employee performance is reviewed annually.,1.0,0.0,0.2,1.0,0.005267
+B,Q19,Who evaluates employee performance?,performance_policy.txt,performance_policy.txt,Employee performance is reviewed annually.,1.0,0.0,0.2,1.0,0.005131
+B,Q20,When does new employee onboarding take place?,training_policy.txt,benefits_policy.txt,Benefit details are provided during employee onboarding.,1.0,0.25,0.2,1.0,0.005153
+B,Q21,How can employees request additional training?,training_policy.txt,training_policy.txt,Employees can request additional training through their reporting manager.,1.0,1.0,0.2,1.0,0.005697
+B,Q22,What is Arun's employee ID?,employee_directory.txt,employee_directory.txt,"Employee 101 is Arun, Developer, IT department, monthly salary 45000.",1.0,1.0,0.4,1.0,0.004772
+B,Q23,Which department does Priya work in?,employee_directory.txt,employee_directory.txt,"Employee 102 is Priya, HR Executive, HR department, monthly salary 40000.",1.0,1.0,0.4,1.0,0.004609
+B,Q24,What is Divya's designation?,employee_directory.txt,employee_directory.txt,"Employee 104 is Divya, Tester, IT department, monthly salary 42000.",1.0,1.0,0.4,1.0,0.005902
+B,Q25,What is Meena's monthly salary?,employee_directory.txt,employee_directory.txt,"Employee 106 is Meena, HR Manager, HR department, monthly salary 60000.",1.0,1.0,0.4,1.0,0.005199
+B,Q26,Who works as a Data Engineer?,employee_directory.txt,employee_directory.txt,"Employee 110 is Kavya, Data Engineer, IT department, monthly salary 58000.",1.0,1.0,0.2,1.0,0.005167
+B,Q27,What benefit can eligible full-time employees enroll in?,benefits_policy.txt,benefits_policy.txt,Eligible full-time employees can enroll in the company health insurance plan.,1.0,1.0,0.2,1.0,0.005552
+B,Q28,Who should employees contact for insurance claim assistance?,benefits_policy.txt,benefits_policy.txt,"Employees should contact HR for policy coverage, dependent enrollment and claim assistance.",1.0,1.0,0.2,1.0,0.004594
+B,Q29,What is the standard resignation notice period?,resignation_policy.txt,resignation_policy.txt,The standard notice period is 30 days unless the employment agreement specifies otherwise.,1.0,1.0,0.2,1.0,0.004582
+B,Q30,Who coordinates the employee exit interview?,resignation_policy.txt,resignation_policy.txt,HR coordinates the exit interview and final settlement process.,1.0,1.0,0.2,1.0,0.005123
+C,Q01,What time should employees arrive at work?,attendance_policy.txt,attendance_policy.txt,Employees must arrive at work by 9:00 AM.,1.0,1.0,0.2,1.0,0.006104
+C,Q02,What are the standard working hours?,attendance_policy.txt,attendance_policy.txt,"Standard working hours are 9:00 AM to 6:00 PM, Monday to Friday.",1.0,1.0,0.2,1.0,0.005755
+C,Q03,Which days are normal working days?,attendance_policy.txt,work_from_home_policy.txt,Remote employees must remain available during normal working hours from 9:00 AM to 6:00 PM.,1.0,0.3333,0.2,1.0,0.007657
+C,Q04,How should employees record attendance?,attendance_policy.txt,attendance_policy.txt,Employees must record attendance using the company attendance system.,1.0,1.0,0.2,1.0,0.009834
+C,Q05,Who should be informed about late arrival?,attendance_policy.txt,attendance_policy.txt,Late arrivals must be reported to the manager.,1.0,0.5,0.2,1.0,0.006219
+C,Q06,How many casual leaves are provided annually?,leave_policy.txt,leave_policy.txt,Full-time employees receive 12 casual leaves and 12 sick leaves per calendar year.,1.0,1.0,0.2,1.0,0.007098
+C,Q07,How many sick leaves are provided annually?,leave_policy.txt,leave_policy.txt,Full-time employees receive 12 casual leaves and 12 sick leaves per calendar year.,1.0,1.0,0.2,1.0,0.005763
+C,Q08,How early should normal leave requests be submitted?,leave_policy.txt,leave_policy.txt,Leave requests must be submitted to the manager at least two days in advance.,1.0,1.0,0.2,1.0,0.00636
+C,Q09,Can unused casual leave be carried forward?,leave_policy.txt,leave_policy.txt,Unused casual leave cannot be carried forward.,1.0,0.875,0.2,0.875,0.005038
+C,Q10,How should emergency sick leave be reported?,leave_policy.txt,leave_policy.txt,Emergency sick leave must be reported as soon as possible.,1.0,1.0,0.2,1.0,0.006407
+C,Q11,When are monthly salaries paid?,salary_policy.txt,salary_policy.txt,Employee salaries are paid on the last working day of every month.,1.0,1.0,0.2,1.0,0.006998
+C,Q12,Where can employees access their payslips?,salary_policy.txt,training_policy.txt,Employees can request additional training through their reporting manager.,1.0,0.25,0.2,1.0,0.005866
+C,Q13,What are possible salary deductions?,salary_policy.txt,salary_policy.txt,Salary deductions may include provident fund and applicable tax.,1.0,1.0,0.2,1.0,0.005873
+C,Q14,Who approves work from home requests?,work_from_home_policy.txt,work_from_home_policy.txt,Employees may request work from home with prior manager approval.,1.0,0.25,0.2,0.75,0.006537
+C,Q15,What are remote working hours?,work_from_home_policy.txt,work_from_home_policy.txt,Remote employees must remain available during normal working hours from 9:00 AM to 6:00 PM.,1.0,1.0,0.2,1.0,0.006618
+C,Q16,Must remote employees attend online meetings?,work_from_home_policy.txt,work_from_home_policy.txt,Employees must attend scheduled online meetings and protect confidential company information.,1.0,0.7143,0.2,0.7143,0.007905
+C,Q17,How often is employee performance reviewed?,performance_policy.txt,performance_policy.txt,Employee performance is reviewed annually.,1.0,1.0,0.2,1.0,0.007088
+C,Q18,Name two performance evaluation factors.,performance_policy.txt,performance_policy.txt,Employee performance is reviewed annually.,1.0,0.0,0.2,1.0,0.006691
+C,Q19,Who evaluates employee performance?,performance_policy.txt,performance_policy.txt,Employee performance is reviewed annually.,1.0,0.0,0.2,1.0,0.005125
+C,Q20,When does new employee onboarding take place?,training_policy.txt,benefits_policy.txt,Benefit details are provided during employee onboarding.,1.0,0.25,0.2,1.0,0.004802
+C,Q21,How can employees request additional training?,training_policy.txt,training_policy.txt,Employees can request additional training through their reporting manager.,1.0,1.0,0.2,1.0,0.005504
+C,Q22,What is Arun's employee ID?,employee_directory.txt,employee_directory.txt,"Employee 101 is Arun, Developer, IT department, monthly salary 45000.",1.0,1.0,0.4,1.0,0.004822
+C,Q23,Which department does Priya work in?,employee_directory.txt,employee_directory.txt,"Employee 102 is Priya, HR Executive, HR department, monthly salary 40000.",1.0,1.0,0.4,1.0,0.004839
+C,Q24,What is Divya's designation?,employee_directory.txt,employee_directory.txt,"Employee 104 is Divya, Tester, IT department, monthly salary 42000.",1.0,1.0,0.4,1.0,0.005516
+C,Q25,What is Meena's monthly salary?,employee_directory.txt,employee_directory.txt,"Employee 106 is Meena, HR Manager, HR department, monthly salary 60000.",1.0,1.0,0.4,1.0,0.005526
+C,Q26,Who works as a Data Engineer?,employee_directory.txt,employee_directory.txt,"Employee 110 is Kavya, Data Engineer, IT department, monthly salary 58000.",1.0,1.0,0.2,1.0,0.005408
+C,Q27,What benefit can eligible full-time employees enroll in?,benefits_policy.txt,benefits_policy.txt,Eligible full-time employees can enroll in the company health insurance plan.,1.0,1.0,0.2,1.0,0.005635
+C,Q28,Who should employees contact for insurance claim assistance?,benefits_policy.txt,benefits_policy.txt,"Employees should contact HR for policy coverage, dependent enrollment and claim assistance.",1.0,1.0,0.2,1.0,0.005466
+C,Q29,What is the standard resignation notice period?,resignation_policy.txt,resignation_policy.txt,The standard notice period is 30 days unless the employment agreement specifies otherwise.,1.0,1.0,0.2,1.0,0.005376
+C,Q30,Who coordinates the employee exit interview?,resignation_policy.txt,resignation_policy.txt,HR coordinates the exit interview and final settlement process.,1.0,1.0,0.2,1.0,0.005505
